@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.Storyboard.XIB" version="3.0" toolsVersion="22505" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES" initialViewController="B8D-0N-5wS">
+    <dependencies>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="22505"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Application-->
+        <scene sceneID="JPo-4y-FX3">
+            <objects>
+                <application id="hnw-xV-0zn" sceneMemberID="viewController">
+                    <menu key="mainMenu" title="Main Menu" systemMenu="main" id="AYu-sK-qS6">
+                        <items>
+                            <menuItem title="SkaleKitMacExample" id="1Xt-HY-uBw">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="SkaleKitMacExample" systemMenu="apple" id="uQy-DD-JDr">
+                                    <items>
+                                        <menuItem title="About SkaleKitMacExample" id="5kV-Vb-QxS">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="orderFrontStandardAboutPanel:" target="Ady-hI-5gd" id="Exp-CZ-Vem"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="VOq-y0-SEH"/>
+                                        <menuItem title="Quit SkaleKitMacExample" keyEquivalent="q" id="4sb-4s-VLi">
+                                            <connections>
+                                                <action selector="terminate:" target="Ady-hI-5gd" id="TesO-uzB-Oh"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Window" id="aUF-d1-5bR">
+                                <modifierMask key="keyEquivalentModifierMask"/>
+                                <menu key="submenu" title="Window" systemMenu="window" id="Td7-aD-5lo">
+                                    <items>
+                                        <menuItem title="Minimize" keyEquivalent="m" id="OY7-WF-poV">
+                                            <connections>
+                                                <action selector="performMiniaturize:" target="Ady-hI-5gd" id="VwT-WD-YPe"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem title="Zoom" id="R4o-n2-Eq4">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="performZoom:" target="Ady-hI-5gd" id="DIl-cC-cCs"/>
+                                            </connections>
+                                        </menuItem>
+                                        <menuItem isSeparatorItem="YES" id="eu3-7i-yIM"/>
+                                        <menuItem title="Bring All to Front" id="LE2-aR-0XJ">
+                                            <modifierMask key="keyEquivalentModifierMask"/>
+                                            <connections>
+                                                <action selector="arrangeInFront:" target="Ady-hI-5gd" id="DRN-fu-gQh"/>
+                                            </connections>
+                                        </menuItem>
+                                    </items>
+                                </menu>
+                            </menuItem>
+                        </items>
+                    </menu>
+                    <connections>
+                        <outlet property="delegate" destination="Voe-Tx-rLC" id="PrD-fu-P6m"/>
+                    </connections>
+                </application>
+                <customObject id="Voe-Tx-rLC" customClass="AppDelegate" customModule="SkaleKitMacExample" customModuleProvider="target"/>
+                <customObject id="YLy-65-1bz" customClass="NSFontManager"/>
+                <customObject id="Ady-hI-5gd" userLabel="First Responder" customClass="NSResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="75" y="0"/>
+        </scene>
+        <!--Window Controller-->
+        <scene sceneID="R2V-B0-nI4">
+            <objects>
+                <windowController id="B8D-0N-5wS" sceneMemberID="viewController">
+                    <window key="window" title="SkaleKit Example" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" animationBehavior="default" id="IQv-IB-iLA">
+                        <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
+                        <rect key="contentRect" x="196" y="240" width="400" height="300"/>
+                        <rect key="screenRect" x="0.0" y="0.0" width="1920" height="1055"/>
+                    </window>
+                    <connections>
+                        <segue destination="XfG-lQ-9wD" kind="relationship" relationship="window.shadowedContentViewController" id="cq2-FE-JQM"/>
+                    </connections>
+                </windowController>
+                <customObject id="Oky-zY-oP4" userLabel="First Responder" customClass="NSResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="75" y="250"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="hIz-AP-VOD">
+            <objects>
+                <viewController id="XfG-lQ-9wD" customClass="ViewController" customModule="SkaleKitMacExample" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" id="m2S-Jp-Qdl">
+                        <rect key="frame" x="0.0" y="0.0" width="400" height="300"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <subviews>
+                            <!-- Status Indicator (circle) -->
+                            <box boxType="custom" cornerRadius="6" title="Box" translatesAutoresizingMaskIntoConstraints="NO" id="statusIndicator">
+                                <rect key="frame" x="165" y="260" width="12" height="12"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="12" id="c1"/>
+                                    <constraint firstAttribute="height" constant="12" id="c2"/>
+                                </constraints>
+                                <color key="fillColor" red="1" green="0" blue="0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <color key="borderColor" white="0" alpha="0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </box>
+                            <!-- Status Label -->
+                            <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="statusLabel">
+                                <rect key="frame" x="183" y="258" width="80" height="16"/>
+                                <textFieldCell key="cell" lineBreakMode="clipping" title="Disconnected" id="c3">
+                                    <font key="font" metaFont="system"/>
+                                    <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                            </textField>
+                            <!-- Weight Label -->
+                            <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="weightLabel">
+                                <rect key="frame" x="100" y="140" width="200" height="60"/>
+                                <textFieldCell key="cell" lineBreakMode="clipping" alignment="center" title="0.0 g" id="c4">
+                                    <font key="font" metaFont="system" size="48"/>
+                                    <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                            </textField>
+                            <!-- Battery Label -->
+                            <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="batteryLabel">
+                                <rect key="frame" x="150" y="115" width="100" height="16"/>
+                                <textFieldCell key="cell" lineBreakMode="clipping" alignment="center" title="" id="c5">
+                                    <font key="font" metaFont="system" size="12"/>
+                                    <color key="textColor" name="secondaryLabelColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                            </textField>
+                            <!-- Connect Button -->
+                            <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="connectButton">
+                                <rect key="frame" x="100" y="50" width="200" height="32"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="200" id="c6"/>
+                                </constraints>
+                                <buttonCell key="cell" type="push" title="Connect Scale" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="c7">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <connections>
+                                    <action selector="connectClicked:" target="XfG-lQ-9wD" id="c8"/>
+                                </connections>
+                            </button>
+                            <!-- Tare Button -->
+                            <button hidden="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="tareButton">
+                                <rect key="frame" x="100" y="50" width="200" height="32"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="200" id="c9"/>
+                                </constraints>
+                                <buttonCell key="cell" type="push" title="Tare" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="c10">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <connections>
+                                    <action selector="tareClicked:" target="XfG-lQ-9wD" id="c11"/>
+                                </connections>
+                            </button>
+                            <!-- Disconnect Button -->
+                            <button hidden="YES" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="disconnectButton">
+                                <rect key="frame" x="100" y="15" width="200" height="32"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="200" id="c12"/>
+                                </constraints>
+                                <buttonCell key="cell" type="push" title="Disconnect" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="c13">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <connections>
+                                    <action selector="disconnectClicked:" target="XfG-lQ-9wD" id="c14"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <constraints>
+                            <!-- Status Indicator constraints -->
+                            <constraint firstItem="statusIndicator" firstAttribute="top" secondItem="m2S-Jp-Qdl" secondAttribute="top" constant="28" id="l1"/>
+                            <constraint firstItem="statusIndicator" firstAttribute="trailing" secondItem="statusLabel" secondAttribute="leading" constant="-6" id="l2"/>
+                            <!-- Status Label constraints -->
+                            <constraint firstItem="statusLabel" firstAttribute="centerY" secondItem="statusIndicator" secondAttribute="centerY" id="l3"/>
+                            <constraint firstItem="statusLabel" firstAttribute="centerX" secondItem="m2S-Jp-Qdl" secondAttribute="centerX" constant="10" id="l4"/>
+                            <!-- Weight Label constraints -->
+                            <constraint firstItem="weightLabel" firstAttribute="centerX" secondItem="m2S-Jp-Qdl" secondAttribute="centerX" id="l5"/>
+                            <constraint firstItem="weightLabel" firstAttribute="centerY" secondItem="m2S-Jp-Qdl" secondAttribute="centerY" constant="20" id="l6"/>
+                            <!-- Battery Label constraints -->
+                            <constraint firstItem="batteryLabel" firstAttribute="centerX" secondItem="m2S-Jp-Qdl" secondAttribute="centerX" id="l7"/>
+                            <constraint firstItem="batteryLabel" firstAttribute="top" secondItem="weightLabel" secondAttribute="bottom" constant="5" id="l8"/>
+                            <!-- Connect Button constraints -->
+                            <constraint firstItem="connectButton" firstAttribute="centerX" secondItem="m2S-Jp-Qdl" secondAttribute="centerX" id="l9"/>
+                            <constraint firstItem="connectButton" firstAttribute="bottom" secondItem="m2S-Jp-Qdl" secondAttribute="bottom" constant="-50" id="l10"/>
+                            <!-- Tare Button constraints -->
+                            <constraint firstItem="tareButton" firstAttribute="centerX" secondItem="m2S-Jp-Qdl" secondAttribute="centerX" id="l11"/>
+                            <constraint firstItem="tareButton" firstAttribute="bottom" secondItem="m2S-Jp-Qdl" secondAttribute="bottom" constant="-50" id="l12"/>
+                            <!-- Disconnect Button constraints -->
+                            <constraint firstItem="disconnectButton" firstAttribute="centerX" secondItem="m2S-Jp-Qdl" secondAttribute="centerX" id="l13"/>
+                            <constraint firstItem="disconnectButton" firstAttribute="bottom" secondItem="m2S-Jp-Qdl" secondAttribute="bottom" constant="-15" id="l14"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="batteryLabel" destination="batteryLabel" id="o1"/>
+                        <outlet property="connectButton" destination="connectButton" id="o2"/>
+                        <outlet property="disconnectButton" destination="disconnectButton" id="o3"/>
+                        <outlet property="statusIndicator" destination="statusIndicator" id="o4"/>
+                        <outlet property="statusLabel" destination="statusLabel" id="o5"/>
+                        <outlet property="tareButton" destination="tareButton" id="o6"/>
+                        <outlet property="weightLabel" destination="weightLabel" id="o7"/>
+                    </connections>
+                </viewController>
+                <customObject id="rPt-NT-nkU" userLabel="First Responder" customClass="NSResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="75" y="655"/>
+        </scene>
+    </scenes>
+</document>

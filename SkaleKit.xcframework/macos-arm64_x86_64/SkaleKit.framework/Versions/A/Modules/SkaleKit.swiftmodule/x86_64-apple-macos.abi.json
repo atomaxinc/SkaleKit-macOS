@@ -1,0 +1,2972 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "SkaleKit",
+    "printedName": "SkaleKit",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "SkaleKit",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreBluetooth",
+        "printedName": "CoreBluetooth",
+        "declKind": "Import",
+        "moduleName": "SkaleKit"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SKError",
+        "printedName": "SKError",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "cancelled",
+            "printedName": "cancelled",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKError.Type) -> SkaleKit.SKError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKError",
+                    "printedName": "SkaleKit.SKError",
+                    "usr": "s:8SkaleKit7SKErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKError",
+                        "printedName": "SkaleKit.SKError",
+                        "usr": "s:8SkaleKit7SKErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit7SKErrorO9cancelledyA2CmF",
+            "mangledName": "$s8SkaleKit7SKErrorO9cancelledyA2CmF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "bleNotAvailable",
+            "printedName": "bleNotAvailable",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKError.Type) -> SkaleKit.SKError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKError",
+                    "printedName": "SkaleKit.SKError",
+                    "usr": "s:8SkaleKit7SKErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKError",
+                        "printedName": "SkaleKit.SKError",
+                        "usr": "s:8SkaleKit7SKErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit7SKErrorO15bleNotAvailableyA2CmF",
+            "mangledName": "$s8SkaleKit7SKErrorO15bleNotAvailableyA2CmF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "deviceAlreadyConnected",
+            "printedName": "deviceAlreadyConnected",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKError.Type) -> SkaleKit.SKError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKError",
+                    "printedName": "SkaleKit.SKError",
+                    "usr": "s:8SkaleKit7SKErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKError",
+                        "printedName": "SkaleKit.SKError",
+                        "usr": "s:8SkaleKit7SKErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit7SKErrorO22deviceAlreadyConnectedyA2CmF",
+            "mangledName": "$s8SkaleKit7SKErrorO22deviceAlreadyConnectedyA2CmF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "connectionUnknown",
+            "printedName": "connectionUnknown",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKError.Type) -> SkaleKit.SKError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKError",
+                    "printedName": "SkaleKit.SKError",
+                    "usr": "s:8SkaleKit7SKErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKError",
+                        "printedName": "SkaleKit.SKError",
+                        "usr": "s:8SkaleKit7SKErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit7SKErrorO17connectionUnknownyA2CmF",
+            "mangledName": "$s8SkaleKit7SKErrorO17connectionUnknownyA2CmF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "connectionInvalidParameters",
+            "printedName": "connectionInvalidParameters",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKError.Type) -> SkaleKit.SKError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKError",
+                    "printedName": "SkaleKit.SKError",
+                    "usr": "s:8SkaleKit7SKErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKError",
+                        "printedName": "SkaleKit.SKError",
+                        "usr": "s:8SkaleKit7SKErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit7SKErrorO27connectionInvalidParametersyA2CmF",
+            "mangledName": "$s8SkaleKit7SKErrorO27connectionInvalidParametersyA2CmF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "connectionInvalidHandle",
+            "printedName": "connectionInvalidHandle",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKError.Type) -> SkaleKit.SKError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKError",
+                    "printedName": "SkaleKit.SKError",
+                    "usr": "s:8SkaleKit7SKErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKError",
+                        "printedName": "SkaleKit.SKError",
+                        "usr": "s:8SkaleKit7SKErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit7SKErrorO23connectionInvalidHandleyA2CmF",
+            "mangledName": "$s8SkaleKit7SKErrorO23connectionInvalidHandleyA2CmF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "connectionTimeout",
+            "printedName": "connectionTimeout",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKError.Type) -> SkaleKit.SKError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKError",
+                    "printedName": "SkaleKit.SKError",
+                    "usr": "s:8SkaleKit7SKErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKError",
+                        "printedName": "SkaleKit.SKError",
+                        "usr": "s:8SkaleKit7SKErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit7SKErrorO17connectionTimeoutyA2CmF",
+            "mangledName": "$s8SkaleKit7SKErrorO17connectionTimeoutyA2CmF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "validation",
+            "printedName": "validation",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKError.Type) -> SkaleKit.SKError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKError",
+                    "printedName": "SkaleKit.SKError",
+                    "usr": "s:8SkaleKit7SKErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKError",
+                        "printedName": "SkaleKit.SKError",
+                        "usr": "s:8SkaleKit7SKErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit7SKErrorO10validationyA2CmF",
+            "mangledName": "$s8SkaleKit7SKErrorO10validationyA2CmF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "invalidDevice",
+            "printedName": "invalidDevice",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKError.Type) -> SkaleKit.SKError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKError",
+                    "printedName": "SkaleKit.SKError",
+                    "usr": "s:8SkaleKit7SKErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKError",
+                        "printedName": "SkaleKit.SKError",
+                        "usr": "s:8SkaleKit7SKErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit7SKErrorO13invalidDeviceyA2CmF",
+            "mangledName": "$s8SkaleKit7SKErrorO13invalidDeviceyA2CmF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "accessError",
+            "printedName": "accessError",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKError.Type) -> SkaleKit.SKError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKError",
+                    "printedName": "SkaleKit.SKError",
+                    "usr": "s:8SkaleKit7SKErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKError",
+                        "printedName": "SkaleKit.SKError",
+                        "usr": "s:8SkaleKit7SKErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit7SKErrorO11accessErroryA2CmF",
+            "mangledName": "$s8SkaleKit7SKErrorO11accessErroryA2CmF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "bluetoothPoweredOff",
+            "printedName": "bluetoothPoweredOff",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKError.Type) -> SkaleKit.SKError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKError",
+                    "printedName": "SkaleKit.SKError",
+                    "usr": "s:8SkaleKit7SKErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKError",
+                        "printedName": "SkaleKit.SKError",
+                        "usr": "s:8SkaleKit7SKErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit7SKErrorO19bluetoothPoweredOffyA2CmF",
+            "mangledName": "$s8SkaleKit7SKErrorO19bluetoothPoweredOffyA2CmF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "unknown",
+            "printedName": "unknown",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKError.Type) -> SkaleKit.SKError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKError",
+                    "printedName": "SkaleKit.SKError",
+                    "usr": "s:8SkaleKit7SKErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKError",
+                        "printedName": "SkaleKit.SKError",
+                        "usr": "s:8SkaleKit7SKErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit7SKErrorO7unknownyA2CmF",
+            "mangledName": "$s8SkaleKit7SKErrorO7unknownyA2CmF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "localizedDescription",
+            "printedName": "localizedDescription",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8SkaleKit7SKErrorO20localizedDescriptionSSvp",
+            "mangledName": "$s8SkaleKit7SKErrorO20localizedDescriptionSSvp",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SkaleKit7SKErrorO20localizedDescriptionSSvg",
+                "mangledName": "$s8SkaleKit7SKErrorO20localizedDescriptionSSvg",
+                "moduleName": "SkaleKit",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "SkaleKit.SKError?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKError",
+                    "printedName": "SkaleKit.SKError",
+                    "usr": "s:8SkaleKit7SKErrorO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8SkaleKit7SKErrorO8rawValueACSgSi_tcfc",
+            "mangledName": "$s8SkaleKit7SKErrorO8rawValueACSgSi_tcfc",
+            "moduleName": "SkaleKit",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8SkaleKit7SKErrorO8rawValueSivp",
+            "mangledName": "$s8SkaleKit7SKErrorO8rawValueSivp",
+            "moduleName": "SkaleKit",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SkaleKit7SKErrorO8rawValueSivg",
+                "mangledName": "$s8SkaleKit7SKErrorO8rawValueSivg",
+                "moduleName": "SkaleKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:8SkaleKit7SKErrorO",
+        "mangledName": "$s8SkaleKit7SKErrorO",
+        "moduleName": "SkaleKit",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SKConnectionState",
+        "printedName": "SKConnectionState",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "disconnected",
+            "printedName": "disconnected",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKConnectionState.Type) -> SkaleKit.SKConnectionState",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKConnectionState",
+                    "printedName": "SkaleKit.SKConnectionState",
+                    "usr": "s:8SkaleKit17SKConnectionStateO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKConnectionState.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKConnectionState",
+                        "printedName": "SkaleKit.SKConnectionState",
+                        "usr": "s:8SkaleKit17SKConnectionStateO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit17SKConnectionStateO12disconnectedyA2CmF",
+            "mangledName": "$s8SkaleKit17SKConnectionStateO12disconnectedyA2CmF",
+            "moduleName": "SkaleKit"
+          },
+          {
+            "kind": "Var",
+            "name": "scanning",
+            "printedName": "scanning",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKConnectionState.Type) -> SkaleKit.SKConnectionState",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKConnectionState",
+                    "printedName": "SkaleKit.SKConnectionState",
+                    "usr": "s:8SkaleKit17SKConnectionStateO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKConnectionState.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKConnectionState",
+                        "printedName": "SkaleKit.SKConnectionState",
+                        "usr": "s:8SkaleKit17SKConnectionStateO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit17SKConnectionStateO8scanningyA2CmF",
+            "mangledName": "$s8SkaleKit17SKConnectionStateO8scanningyA2CmF",
+            "moduleName": "SkaleKit"
+          },
+          {
+            "kind": "Var",
+            "name": "connecting",
+            "printedName": "connecting",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKConnectionState.Type) -> SkaleKit.SKConnectionState",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKConnectionState",
+                    "printedName": "SkaleKit.SKConnectionState",
+                    "usr": "s:8SkaleKit17SKConnectionStateO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKConnectionState.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKConnectionState",
+                        "printedName": "SkaleKit.SKConnectionState",
+                        "usr": "s:8SkaleKit17SKConnectionStateO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit17SKConnectionStateO10connectingyA2CmF",
+            "mangledName": "$s8SkaleKit17SKConnectionStateO10connectingyA2CmF",
+            "moduleName": "SkaleKit"
+          },
+          {
+            "kind": "Var",
+            "name": "connected",
+            "printedName": "connected",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SkaleKit.SKConnectionState.Type) -> SkaleKit.SKConnectionState",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKConnectionState",
+                    "printedName": "SkaleKit.SKConnectionState",
+                    "usr": "s:8SkaleKit17SKConnectionStateO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SkaleKit.SKConnectionState.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKConnectionState",
+                        "printedName": "SkaleKit.SKConnectionState",
+                        "usr": "s:8SkaleKit17SKConnectionStateO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8SkaleKit17SKConnectionStateO9connectedyA2CmF",
+            "mangledName": "$s8SkaleKit17SKConnectionStateO9connectedyA2CmF",
+            "moduleName": "SkaleKit"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SKConnectionState",
+                "printedName": "SkaleKit.SKConnectionState",
+                "usr": "s:8SkaleKit17SKConnectionStateO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SKConnectionState",
+                "printedName": "SkaleKit.SKConnectionState",
+                "usr": "s:8SkaleKit17SKConnectionStateO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit17SKConnectionStateO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s8SkaleKit17SKConnectionStateO2eeoiySbAC_ACtFZ",
+            "moduleName": "SkaleKit",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8SkaleKit17SKConnectionStateO9hashValueSivp",
+            "mangledName": "$s8SkaleKit17SKConnectionStateO9hashValueSivp",
+            "moduleName": "SkaleKit",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SkaleKit17SKConnectionStateO9hashValueSivg",
+                "mangledName": "$s8SkaleKit17SKConnectionStateO9hashValueSivg",
+                "moduleName": "SkaleKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit17SKConnectionStateO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s8SkaleKit17SKConnectionStateO4hash4intoys6HasherVz_tF",
+            "moduleName": "SkaleKit",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:8SkaleKit17SKConnectionStateO",
+        "mangledName": "$s8SkaleKit17SKConnectionStateO",
+        "moduleName": "SkaleKit",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SKSkaleDelegate",
+        "printedName": "SKSkaleDelegate",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "skaleDidConnect",
+            "printedName": "skaleDidConnect(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SKSkale",
+                "printedName": "SkaleKit.SKSkale",
+                "usr": "c:@M@SkaleKit@objc(cs)SKSkale"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit15SKSkaleDelegateP15skaleDidConnectyyAA0C0CF",
+            "mangledName": "$s8SkaleKit15SKSkaleDelegateP15skaleDidConnectyyAA0C0CF",
+            "moduleName": "SkaleKit",
+            "genericSig": "<τ_0_0 where τ_0_0 : SkaleKit.SKSkaleDelegate>",
+            "sugared_genericSig": "<Self where Self : SkaleKit.SKSkaleDelegate>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "skaleDidDisconnect",
+            "printedName": "skaleDidDisconnect(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SKSkale",
+                "printedName": "SkaleKit.SKSkale",
+                "usr": "c:@M@SkaleKit@objc(cs)SKSkale"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit15SKSkaleDelegateP18skaleDidDisconnectyyAA0C0CF",
+            "mangledName": "$s8SkaleKit15SKSkaleDelegateP18skaleDidDisconnectyyAA0C0CF",
+            "moduleName": "SkaleKit",
+            "genericSig": "<τ_0_0 where τ_0_0 : SkaleKit.SKSkaleDelegate>",
+            "sugared_genericSig": "<Self where Self : SkaleKit.SKSkaleDelegate>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "skale",
+            "printedName": "skale(_:didEncounterError:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SKSkale",
+                "printedName": "SkaleKit.SKSkale",
+                "usr": "c:@M@SkaleKit@objc(cs)SKSkale"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SKError",
+                "printedName": "SkaleKit.SKError",
+                "usr": "s:8SkaleKit7SKErrorO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit15SKSkaleDelegateP5skale_17didEncounterErroryAA0C0C_AA7SKErrorOtF",
+            "mangledName": "$s8SkaleKit15SKSkaleDelegateP5skale_17didEncounterErroryAA0C0C_AA7SKErrorOtF",
+            "moduleName": "SkaleKit",
+            "genericSig": "<τ_0_0 where τ_0_0 : SkaleKit.SKSkaleDelegate>",
+            "sugared_genericSig": "<Self where Self : SkaleKit.SKSkaleDelegate>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "skale",
+            "printedName": "skale(_:didUpdateWeight:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SKSkale",
+                "printedName": "SkaleKit.SKSkale",
+                "usr": "c:@M@SkaleKit@objc(cs)SKSkale"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit15SKSkaleDelegateP5skale_15didUpdateWeightyAA0C0C_SftF",
+            "mangledName": "$s8SkaleKit15SKSkaleDelegateP5skale_15didUpdateWeightyAA0C0C_SftF",
+            "moduleName": "SkaleKit",
+            "genericSig": "<τ_0_0 where τ_0_0 : SkaleKit.SKSkaleDelegate>",
+            "sugared_genericSig": "<Self where Self : SkaleKit.SKSkaleDelegate>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "skale",
+            "printedName": "skale(_:didClickButton:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SKSkale",
+                "printedName": "SkaleKit.SKSkale",
+                "usr": "c:@M@SkaleKit@objc(cs)SKSkale"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit15SKSkaleDelegateP5skale_14didClickButtonyAA0C0C_SitF",
+            "mangledName": "$s8SkaleKit15SKSkaleDelegateP5skale_14didClickButtonyAA0C0C_SitF",
+            "moduleName": "SkaleKit",
+            "genericSig": "<τ_0_0 where τ_0_0 : SkaleKit.SKSkaleDelegate>",
+            "sugared_genericSig": "<Self where Self : SkaleKit.SKSkaleDelegate>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "skale",
+            "printedName": "skale(_:didUpdateBattery:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SKSkale",
+                "printedName": "SkaleKit.SKSkale",
+                "usr": "c:@M@SkaleKit@objc(cs)SKSkale"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit15SKSkaleDelegateP5skale_16didUpdateBatteryyAA0C0C_SitF",
+            "mangledName": "$s8SkaleKit15SKSkaleDelegateP5skale_16didUpdateBatteryyAA0C0C_SitF",
+            "moduleName": "SkaleKit",
+            "genericSig": "<τ_0_0 where τ_0_0 : SkaleKit.SKSkaleDelegate>",
+            "sugared_genericSig": "<Self where Self : SkaleKit.SKSkaleDelegate>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "skale",
+            "printedName": "skale(_:didClickButton:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SKSkale",
+                "printedName": "SkaleKit.SKSkale",
+                "usr": "c:@M@SkaleKit@objc(cs)SKSkale"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit15SKSkaleDelegatePAAE5skale_14didClickButtonyAA0C0C_SitF",
+            "mangledName": "$s8SkaleKit15SKSkaleDelegatePAAE5skale_14didClickButtonyAA0C0C_SitF",
+            "moduleName": "SkaleKit",
+            "genericSig": "<τ_0_0 where τ_0_0 : SkaleKit.SKSkaleDelegate>",
+            "sugared_genericSig": "<Self where Self : SkaleKit.SKSkaleDelegate>",
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "skale",
+            "printedName": "skale(_:didUpdateBattery:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SKSkale",
+                "printedName": "SkaleKit.SKSkale",
+                "usr": "c:@M@SkaleKit@objc(cs)SKSkale"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit15SKSkaleDelegatePAAE5skale_16didUpdateBatteryyAA0C0C_SitF",
+            "mangledName": "$s8SkaleKit15SKSkaleDelegatePAAE5skale_16didUpdateBatteryyAA0C0C_SitF",
+            "moduleName": "SkaleKit",
+            "genericSig": "<τ_0_0 where τ_0_0 : SkaleKit.SKSkaleDelegate>",
+            "sugared_genericSig": "<Self where Self : SkaleKit.SKSkaleDelegate>",
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:8SkaleKit15SKSkaleDelegateP",
+        "mangledName": "$s8SkaleKit15SKSkaleDelegateP",
+        "moduleName": "SkaleKit",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SKSkale",
+        "printedName": "SKSkale",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "delegate",
+            "printedName": "delegate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "WeakStorage",
+                "printedName": "(any SkaleKit.SKSkaleDelegate)?"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8SkaleKit7SKSkaleC8delegateAA0C8Delegate_pSgvp",
+            "mangledName": "$s8SkaleKit7SKSkaleC8delegateAA0C8Delegate_pSgvp",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "ReferenceOwnership",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "ownership": 1,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any SkaleKit.SKSkaleDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKSkaleDelegate",
+                        "printedName": "any SkaleKit.SKSkaleDelegate",
+                        "usr": "s:8SkaleKit15SKSkaleDelegateP"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SkaleKit7SKSkaleC8delegateAA0C8Delegate_pSgvg",
+                "mangledName": "$s8SkaleKit7SKSkaleC8delegateAA0C8Delegate_pSgvg",
+                "moduleName": "SkaleKit",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any SkaleKit.SKSkaleDelegate)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SKSkaleDelegate",
+                        "printedName": "any SkaleKit.SKSkaleDelegate",
+                        "usr": "s:8SkaleKit15SKSkaleDelegateP"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SkaleKit7SKSkaleC8delegateAA0C8Delegate_pSgvs",
+                "mangledName": "$s8SkaleKit7SKSkaleC8delegateAA0C8Delegate_pSgvs",
+                "moduleName": "SkaleKit",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SkaleKit7SKSkaleC8delegateAA0C8Delegate_pSgvM",
+                "mangledName": "$s8SkaleKit7SKSkaleC8delegateAA0C8Delegate_pSgvM",
+                "moduleName": "SkaleKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isAutoConnectEnabled",
+            "printedName": "isAutoConnectEnabled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8SkaleKit7SKSkaleC20isAutoConnectEnabledSbvp",
+            "mangledName": "$s8SkaleKit7SKSkaleC20isAutoConnectEnabledSbvp",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SkaleKit7SKSkaleC20isAutoConnectEnabledSbvg",
+                "mangledName": "$s8SkaleKit7SKSkaleC20isAutoConnectEnabledSbvg",
+                "moduleName": "SkaleKit",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SkaleKit7SKSkaleC20isAutoConnectEnabledSbvs",
+                "mangledName": "$s8SkaleKit7SKSkaleC20isAutoConnectEnabledSbvs",
+                "moduleName": "SkaleKit",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SkaleKit7SKSkaleC20isAutoConnectEnabledSbvM",
+                "mangledName": "$s8SkaleKit7SKSkaleC20isAutoConnectEnabledSbvM",
+                "moduleName": "SkaleKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isConnected",
+            "printedName": "isConnected",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8SkaleKit7SKSkaleC11isConnectedSbvp",
+            "mangledName": "$s8SkaleKit7SKSkaleC11isConnectedSbvp",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SkaleKit7SKSkaleC11isConnectedSbvg",
+                "mangledName": "$s8SkaleKit7SKSkaleC11isConnectedSbvg",
+                "moduleName": "SkaleKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "connectionState",
+            "printedName": "connectionState",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SKConnectionState",
+                "printedName": "SkaleKit.SKConnectionState",
+                "usr": "s:8SkaleKit17SKConnectionStateO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8SkaleKit7SKSkaleC15connectionStateAA012SKConnectionE0Ovp",
+            "mangledName": "$s8SkaleKit7SKSkaleC15connectionStateAA012SKConnectionE0Ovp",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "SetterAccess",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SKConnectionState",
+                    "printedName": "SkaleKit.SKConnectionState",
+                    "usr": "s:8SkaleKit17SKConnectionStateO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8SkaleKit7SKSkaleC15connectionStateAA012SKConnectionE0Ovg",
+                "mangledName": "$s8SkaleKit7SKSkaleC15connectionStateAA012SKConnectionE0Ovg",
+                "moduleName": "SkaleKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SKSkale",
+                "printedName": "SkaleKit.SKSkale",
+                "usr": "c:@M@SkaleKit@objc(cs)SKSkale"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@SkaleKit@objc(cs)SKSkale(im)init",
+            "mangledName": "$s8SkaleKit7SKSkaleCACycfc",
+            "moduleName": "SkaleKit",
+            "overriding": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "startScanning",
+            "printedName": "startScanning()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit7SKSkaleC13startScanningyyF",
+            "mangledName": "$s8SkaleKit7SKSkaleC13startScanningyyF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "stopScanning",
+            "printedName": "stopScanning()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit7SKSkaleC12stopScanningyyF",
+            "mangledName": "$s8SkaleKit7SKSkaleC12stopScanningyyF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getDiscoveredDevices",
+            "printedName": "getDiscoveredDevices()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[CoreBluetooth.CBPeripheral]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CBPeripheral",
+                    "printedName": "CoreBluetooth.CBPeripheral",
+                    "usr": "c:objc(cs)CBPeripheral"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit7SKSkaleC20getDiscoveredDevicesSaySo12CBPeripheralCGyF",
+            "mangledName": "$s8SkaleKit7SKSkaleC20getDiscoveredDevicesSaySo12CBPeripheralCGyF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "connect",
+            "printedName": "connect(to:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBPeripheral",
+                "printedName": "CoreBluetooth.CBPeripheral",
+                "usr": "c:objc(cs)CBPeripheral"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(((any Swift.Error)?) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "((any Swift.Error)?) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "(any Swift.Error)?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Error",
+                            "printedName": "any Swift.Error",
+                            "usr": "s:s5ErrorP"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit7SKSkaleC7connect2to10completionySo12CBPeripheralC_ys5Error_pSgcSgtF",
+            "mangledName": "$s8SkaleKit7SKSkaleC7connect2to10completionySo12CBPeripheralC_ys5Error_pSgcSgtF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "disconnect",
+            "printedName": "disconnect()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit7SKSkaleC10disconnectyyF",
+            "mangledName": "$s8SkaleKit7SKSkaleC10disconnectyyF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "tare",
+            "printedName": "tare()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit7SKSkaleC4tareyyF",
+            "mangledName": "$s8SkaleKit7SKSkaleC4tareyyF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setLEDDisplay",
+            "printedName": "setLEDDisplay(on:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit7SKSkaleC13setLEDDisplay2onySb_tF",
+            "mangledName": "$s8SkaleKit7SKSkaleC13setLEDDisplay2onySb_tF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "readBatteryLevel",
+            "printedName": "readBatteryLevel(completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Int) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit7SKSkaleC16readBatteryLevel10completionyySic_tF",
+            "mangledName": "$s8SkaleKit7SKSkaleC16readBatteryLevel10completionyySic_tF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "centralManagerDidUpdateState",
+            "printedName": "centralManagerDidUpdateState(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBCentralManager",
+                "printedName": "CoreBluetooth.CBCentralManager",
+                "usr": "c:objc(cs)CBCentralManager"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SkaleKit@objc(cs)SKSkale(im)centralManagerDidUpdateState:",
+            "mangledName": "$s8SkaleKit7SKSkaleC28centralManagerDidUpdateStateyySo09CBCentralE0CF",
+            "moduleName": "SkaleKit",
+            "objc_name": "centralManagerDidUpdateState:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "centralManager",
+            "printedName": "centralManager(_:didDiscover:advertisementData:rssi:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBCentralManager",
+                "printedName": "CoreBluetooth.CBCentralManager",
+                "usr": "c:objc(cs)CBCentralManager"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBPeripheral",
+                "printedName": "CoreBluetooth.CBPeripheral",
+                "usr": "c:objc(cs)CBPeripheral"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NSNumber",
+                "printedName": "Foundation.NSNumber",
+                "usr": "c:objc(cs)NSNumber"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SkaleKit@objc(cs)SKSkale(im)centralManager:didDiscoverPeripheral:advertisementData:RSSI:",
+            "mangledName": "$s8SkaleKit7SKSkaleC14centralManager_11didDiscover17advertisementData4rssiySo09CBCentralE0C_So12CBPeripheralCSDySSypGSo8NSNumberCtF",
+            "moduleName": "SkaleKit",
+            "objc_name": "centralManager:didDiscoverPeripheral:advertisementData:RSSI:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "centralManager",
+            "printedName": "centralManager(_:didConnect:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBCentralManager",
+                "printedName": "CoreBluetooth.CBCentralManager",
+                "usr": "c:objc(cs)CBCentralManager"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBPeripheral",
+                "printedName": "CoreBluetooth.CBPeripheral",
+                "usr": "c:objc(cs)CBPeripheral"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SkaleKit@objc(cs)SKSkale(im)centralManager:didConnectPeripheral:",
+            "mangledName": "$s8SkaleKit7SKSkaleC14centralManager_10didConnectySo09CBCentralE0C_So12CBPeripheralCtF",
+            "moduleName": "SkaleKit",
+            "objc_name": "centralManager:didConnectPeripheral:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "centralManager",
+            "printedName": "centralManager(_:didFailToConnect:error:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBCentralManager",
+                "printedName": "CoreBluetooth.CBCentralManager",
+                "usr": "c:objc(cs)CBCentralManager"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBPeripheral",
+                "printedName": "CoreBluetooth.CBPeripheral",
+                "usr": "c:objc(cs)CBPeripheral"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any Swift.Error)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Error",
+                    "printedName": "any Swift.Error",
+                    "usr": "s:s5ErrorP"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SkaleKit@objc(cs)SKSkale(im)centralManager:didFailToConnectPeripheral:error:",
+            "mangledName": "$s8SkaleKit7SKSkaleC14centralManager_16didFailToConnect5errorySo09CBCentralE0C_So12CBPeripheralCs5Error_pSgtF",
+            "moduleName": "SkaleKit",
+            "objc_name": "centralManager:didFailToConnectPeripheral:error:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "centralManager",
+            "printedName": "centralManager(_:didDisconnectPeripheral:error:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBCentralManager",
+                "printedName": "CoreBluetooth.CBCentralManager",
+                "usr": "c:objc(cs)CBCentralManager"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBPeripheral",
+                "printedName": "CoreBluetooth.CBPeripheral",
+                "usr": "c:objc(cs)CBPeripheral"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any Swift.Error)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Error",
+                    "printedName": "any Swift.Error",
+                    "usr": "s:s5ErrorP"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SkaleKit@objc(cs)SKSkale(im)centralManager:didDisconnectPeripheral:error:",
+            "mangledName": "$s8SkaleKit7SKSkaleC14centralManager_23didDisconnectPeripheral5errorySo09CBCentralE0C_So12CBPeripheralCs5Error_pSgtF",
+            "moduleName": "SkaleKit",
+            "objc_name": "centralManager:didDisconnectPeripheral:error:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "peripheral",
+            "printedName": "peripheral(_:didDiscoverServices:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBPeripheral",
+                "printedName": "CoreBluetooth.CBPeripheral",
+                "usr": "c:objc(cs)CBPeripheral"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any Swift.Error)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Error",
+                    "printedName": "any Swift.Error",
+                    "usr": "s:s5ErrorP"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SkaleKit@objc(cs)SKSkale(im)peripheral:didDiscoverServices:",
+            "mangledName": "$s8SkaleKit7SKSkaleC10peripheral_19didDiscoverServicesySo12CBPeripheralC_s5Error_pSgtF",
+            "moduleName": "SkaleKit",
+            "objc_name": "peripheral:didDiscoverServices:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "peripheral",
+            "printedName": "peripheral(_:didDiscoverCharacteristicsFor:error:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBPeripheral",
+                "printedName": "CoreBluetooth.CBPeripheral",
+                "usr": "c:objc(cs)CBPeripheral"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBService",
+                "printedName": "CoreBluetooth.CBService",
+                "usr": "c:objc(cs)CBService"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any Swift.Error)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Error",
+                    "printedName": "any Swift.Error",
+                    "usr": "s:s5ErrorP"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SkaleKit@objc(cs)SKSkale(im)peripheral:didDiscoverCharacteristicsForService:error:",
+            "mangledName": "$s8SkaleKit7SKSkaleC10peripheral_29didDiscoverCharacteristicsFor5errorySo12CBPeripheralC_So9CBServiceCs5Error_pSgtF",
+            "moduleName": "SkaleKit",
+            "objc_name": "peripheral:didDiscoverCharacteristicsForService:error:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "peripheral",
+            "printedName": "peripheral(_:didUpdateValueFor:error:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBPeripheral",
+                "printedName": "CoreBluetooth.CBPeripheral",
+                "usr": "c:objc(cs)CBPeripheral"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBCharacteristic",
+                "printedName": "CoreBluetooth.CBCharacteristic",
+                "usr": "c:objc(cs)CBCharacteristic"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any Swift.Error)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Error",
+                    "printedName": "any Swift.Error",
+                    "usr": "s:s5ErrorP"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SkaleKit@objc(cs)SKSkale(im)peripheral:didUpdateValueForCharacteristic:error:",
+            "mangledName": "$s8SkaleKit7SKSkaleC10peripheral_17didUpdateValueFor5errorySo12CBPeripheralC_So16CBCharacteristicCs5Error_pSgtF",
+            "moduleName": "SkaleKit",
+            "objc_name": "peripheral:didUpdateValueForCharacteristic:error:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "peripheral",
+            "printedName": "peripheral(_:didWriteValueFor:error:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBPeripheral",
+                "printedName": "CoreBluetooth.CBPeripheral",
+                "usr": "c:objc(cs)CBPeripheral"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBCharacteristic",
+                "printedName": "CoreBluetooth.CBCharacteristic",
+                "usr": "c:objc(cs)CBCharacteristic"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any Swift.Error)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Error",
+                    "printedName": "any Swift.Error",
+                    "usr": "s:s5ErrorP"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SkaleKit@objc(cs)SKSkale(im)peripheral:didWriteValueForCharacteristic:error:",
+            "mangledName": "$s8SkaleKit7SKSkaleC10peripheral_16didWriteValueFor5errorySo12CBPeripheralC_So16CBCharacteristicCs5Error_pSgtF",
+            "moduleName": "SkaleKit",
+            "objc_name": "peripheral:didWriteValueForCharacteristic:error:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "peripheral",
+            "printedName": "peripheral(_:didUpdateNotificationStateFor:error:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBPeripheral",
+                "printedName": "CoreBluetooth.CBPeripheral",
+                "usr": "c:objc(cs)CBPeripheral"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CBCharacteristic",
+                "printedName": "CoreBluetooth.CBCharacteristic",
+                "usr": "c:objc(cs)CBCharacteristic"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any Swift.Error)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Error",
+                    "printedName": "any Swift.Error",
+                    "usr": "s:s5ErrorP"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SkaleKit@objc(cs)SKSkale(im)peripheral:didUpdateNotificationStateForCharacteristic:error:",
+            "mangledName": "$s8SkaleKit7SKSkaleC10peripheral_29didUpdateNotificationStateFor5errorySo12CBPeripheralC_So16CBCharacteristicCs5Error_pSgtF",
+            "moduleName": "SkaleKit",
+            "objc_name": "peripheral:didUpdateNotificationStateForCharacteristic:error:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@SkaleKit@objc(cs)SKSkale",
+        "mangledName": "$s8SkaleKit7SKSkaleC",
+        "moduleName": "SkaleKit",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "SkaleKit",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "AppKit",
+        "printedName": "AppKit",
+        "declKind": "Import",
+        "moduleName": "SkaleKit"
+      },
+      {
+        "kind": "Import",
+        "name": "CoreBluetooth",
+        "printedName": "CoreBluetooth",
+        "declKind": "Import",
+        "moduleName": "SkaleKit"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "SKDevicePicker",
+        "printedName": "SKDevicePicker",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(skale:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SKDevicePicker",
+                "printedName": "SkaleKit.SKDevicePicker",
+                "usr": "c:@M@SkaleKit@objc(cs)SKDevicePicker"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SKSkale",
+                "printedName": "SkaleKit.SKSkale",
+                "usr": "c:@M@SkaleKit@objc(cs)SKSkale"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8SkaleKit14SKDevicePickerC5skaleAcA7SKSkaleC_tcfc",
+            "mangledName": "$s8SkaleKit14SKDevicePickerC5skaleAcA7SKSkaleC_tcfc",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "show",
+            "printedName": "show(completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CoreBluetooth.CBPeripheral?, (any Swift.Error)?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "(CoreBluetooth.CBPeripheral?, (any Swift.Error)?)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "CoreBluetooth.CBPeripheral?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "CBPeripheral",
+                            "printedName": "CoreBluetooth.CBPeripheral",
+                            "usr": "c:objc(cs)CBPeripheral"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "(any Swift.Error)?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Error",
+                            "printedName": "any Swift.Error",
+                            "usr": "s:s5ErrorP"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit14SKDevicePickerC4show10completionyySo12CBPeripheralCSg_s5Error_pSgtc_tF",
+            "mangledName": "$s8SkaleKit14SKDevicePickerC4show10completionyySo12CBPeripheralCSg_s5Error_pSgtc_tF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "dismiss",
+            "printedName": "dismiss()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8SkaleKit14SKDevicePickerC7dismissyyF",
+            "mangledName": "$s8SkaleKit14SKDevicePickerC7dismissyyF",
+            "moduleName": "SkaleKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SKDevicePicker",
+                "printedName": "SkaleKit.SKDevicePicker",
+                "usr": "c:@M@SkaleKit@objc(cs)SKDevicePicker"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@SkaleKit@objc(cs)SKDevicePicker(im)init",
+            "mangledName": "$s8SkaleKit14SKDevicePickerCACycfc",
+            "moduleName": "SkaleKit",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "numberOfRows",
+            "printedName": "numberOfRows(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NSTableView",
+                "printedName": "AppKit.NSTableView",
+                "usr": "c:objc(cs)NSTableView"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SkaleKit@objc(cs)SKDevicePicker(im)numberOfRowsInTableView:",
+            "mangledName": "$s8SkaleKit14SKDevicePickerC12numberOfRows2inSiSo11NSTableViewC_tF",
+            "moduleName": "SkaleKit",
+            "objc_name": "numberOfRowsInTableView:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "tableView",
+            "printedName": "tableView(_:viewFor:row:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "AppKit.NSView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSView",
+                    "printedName": "AppKit.NSView",
+                    "usr": "c:objc(cs)NSView"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NSTableView",
+                "printedName": "AppKit.NSTableView",
+                "usr": "c:objc(cs)NSTableView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "AppKit.NSTableColumn?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSTableColumn",
+                    "printedName": "AppKit.NSTableColumn",
+                    "usr": "c:objc(cs)NSTableColumn"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SkaleKit@objc(cs)SKDevicePicker(im)tableView:viewForTableColumn:row:",
+            "mangledName": "$s8SkaleKit14SKDevicePickerC9tableView_7viewFor3rowSo6NSViewCSgSo07NSTableF0C_So0K6ColumnCSgSitF",
+            "moduleName": "SkaleKit",
+            "objc_name": "tableView:viewForTableColumn:row:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "tableViewSelectionDidChange",
+            "printedName": "tableViewSelectionDidChange(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Notification",
+                "printedName": "Foundation.Notification",
+                "usr": "s:10Foundation12NotificationV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SkaleKit@objc(cs)SKDevicePicker(im)tableViewSelectionDidChange:",
+            "mangledName": "$s8SkaleKit14SKDevicePickerC27tableViewSelectionDidChangeyy10Foundation12NotificationVF",
+            "moduleName": "SkaleKit",
+            "objc_name": "tableViewSelectionDidChange:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "windowWillClose",
+            "printedName": "windowWillClose(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Notification",
+                "printedName": "Foundation.Notification",
+                "usr": "s:10Foundation12NotificationV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@SkaleKit@objc(cs)SKDevicePicker(im)windowWillClose:",
+            "mangledName": "$s8SkaleKit14SKDevicePickerC15windowWillCloseyy10Foundation12NotificationVF",
+            "moduleName": "SkaleKit",
+            "objc_name": "windowWillClose:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@SkaleKit@objc(cs)SKDevicePicker",
+        "mangledName": "$s8SkaleKit14SKDevicePickerC",
+        "moduleName": "SkaleKit",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "IntegerLiteral",
+      "offset": 335,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "IntegerLiteral",
+      "offset": 409,
+      "length": 15,
+      "value": "101"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "IntegerLiteral",
+      "offset": 472,
+      "length": 22,
+      "value": "102"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "IntegerLiteral",
+      "offset": 546,
+      "length": 17,
+      "value": "103"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "IntegerLiteral",
+      "offset": 611,
+      "length": 27,
+      "value": "104"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "IntegerLiteral",
+      "offset": 682,
+      "length": 23,
+      "value": "105"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "IntegerLiteral",
+      "offset": 744,
+      "length": 17,
+      "value": "106"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "IntegerLiteral",
+      "offset": 805,
+      "length": 10,
+      "value": "107"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "IntegerLiteral",
+      "offset": 880,
+      "length": 13,
+      "value": "108"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "IntegerLiteral",
+      "offset": 960,
+      "length": 11,
+      "value": "109"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1014,
+      "length": 19,
+      "value": "110"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1065,
+      "length": 7,
+      "value": "111"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2904,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2959,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "Array",
+      "offset": 3237,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3662,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "StringLiteral",
+      "offset": 3759,
+      "length": 38,
+      "value": "\"0000ff08-0000-1000-8000-00805f9b34fb\""
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "StringLiteral",
+      "offset": 3854,
+      "length": 38,
+      "value": "\"0000ef81-0000-1000-8000-00805f9b34fb\""
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "StringLiteral",
+      "offset": 3945,
+      "length": 38,
+      "value": "\"0000ef80-0000-1000-8000-00805f9b34fb\""
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "StringLiteral",
+      "offset": 4041,
+      "length": 38,
+      "value": "\"0000ef82-0000-1000-8000-00805f9b34fb\""
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "StringLiteral",
+      "offset": 4134,
+      "length": 38,
+      "value": "\"0000180f-0000-1000-8000-00805f9b34fb\""
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "StringLiteral",
+      "offset": 4224,
+      "length": 38,
+      "value": "\"00002a19-0000-1000-8000-00805f9b34fb\""
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "StringLiteral",
+      "offset": 4301,
+      "length": 7,
+      "value": "\"SKALE\""
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4366,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SkaleKit.swift",
+      "kind": "StringLiteral",
+      "offset": 4499,
+      "length": 25,
+      "value": "\"com.atomax.skalekit.ble\""
+    },
+    {
+      "filePath": "\/Users\/ryan\/GitProjects\/skale\/skalekit\/macos\/src\/SkaleKit\/Sources\/SkaleKit\/SKDevicePicker.swift",
+      "kind": "Array",
+      "offset": 697,
+      "length": 2,
+      "value": "[]"
+    }
+  ]
+}

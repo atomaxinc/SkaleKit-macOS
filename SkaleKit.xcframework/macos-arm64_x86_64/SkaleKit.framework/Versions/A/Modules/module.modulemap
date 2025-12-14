@@ -1,0 +1,4 @@
+framework module SkaleKit {
+  header "SkaleKit-Swift.h"
+  requires objc
+}

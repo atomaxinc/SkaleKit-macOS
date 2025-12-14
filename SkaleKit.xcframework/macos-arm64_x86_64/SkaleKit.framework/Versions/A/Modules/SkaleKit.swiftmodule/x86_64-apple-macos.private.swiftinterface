@@ -1,0 +1,111 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.1 effective-5.10 (swiftlang-6.1.0.110.21 clang-1700.0.13.3)
+// swift-module-flags: -target x86_64-apple-macos11.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name SkaleKit
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -interface-compiler-version 6.1
+import AppKit
+import CoreBluetooth
+import Foundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public enum SKError : Swift.Int, Swift.Error {
+  case cancelled
+  case bleNotAvailable
+  case deviceAlreadyConnected
+  case connectionUnknown
+  case connectionInvalidParameters
+  case connectionInvalidHandle
+  case connectionTimeout
+  case validation
+  case invalidDevice
+  case accessError
+  case bluetoothPoweredOff
+  case unknown
+  public var localizedDescription: Swift.String {
+    get
+  }
+  public init?(rawValue: Swift.Int)
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+public enum SKConnectionState {
+  case disconnected
+  case scanning
+  case connecting
+  case connected
+  public static func == (a: SkaleKit.SKConnectionState, b: SkaleKit.SKConnectionState) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public protocol SKSkaleDelegate : AnyObject {
+  func skaleDidConnect(_ skale: SkaleKit.SKSkale)
+  func skaleDidDisconnect(_ skale: SkaleKit.SKSkale)
+  func skale(_ skale: SkaleKit.SKSkale, didEncounterError error: SkaleKit.SKError)
+  func skale(_ skale: SkaleKit.SKSkale, didUpdateWeight weight: Swift.Float)
+  func skale(_ skale: SkaleKit.SKSkale, didClickButton buttonIndex: Swift.Int)
+  func skale(_ skale: SkaleKit.SKSkale, didUpdateBattery level: Swift.Int)
+}
+extension SkaleKit.SKSkaleDelegate {
+  public func skale(_ skale: SkaleKit.SKSkale, didClickButton buttonIndex: Swift.Int)
+  public func skale(_ skale: SkaleKit.SKSkale, didUpdateBattery level: Swift.Int)
+}
+@objc @_inheritsConvenienceInitializers public class SKSkale : ObjectiveC.NSObject {
+  weak public var delegate: (any SkaleKit.SKSkaleDelegate)?
+  public var isAutoConnectEnabled: Swift.Bool
+  public var isConnected: Swift.Bool {
+    get
+  }
+  public var connectionState: SkaleKit.SKConnectionState {
+    get
+  }
+  @objc override dynamic public init()
+  public func startScanning()
+  public func stopScanning()
+  public func getDiscoveredDevices() -> [CoreBluetooth.CBPeripheral]
+  public func connect(to peripheral: CoreBluetooth.CBPeripheral, completion: (((any Swift.Error)?) -> Swift.Void)? = nil)
+  public func disconnect()
+  public func tare()
+  public func setLEDDisplay(on: Swift.Bool)
+  public func readBatteryLevel(completion: @escaping (Swift.Int) -> Swift.Void)
+  @objc deinit
+}
+extension SkaleKit.SKSkale : CoreBluetooth.CBCentralManagerDelegate {
+  @objc dynamic public func centralManagerDidUpdateState(_ central: CoreBluetooth.CBCentralManager)
+  @objc dynamic public func centralManager(_ central: CoreBluetooth.CBCentralManager, didDiscover peripheral: CoreBluetooth.CBPeripheral, advertisementData: [Swift.String : Any], rssi RSSI: Foundation.NSNumber)
+  @objc dynamic public func centralManager(_ central: CoreBluetooth.CBCentralManager, didConnect peripheral: CoreBluetooth.CBPeripheral)
+  @objc dynamic public func centralManager(_ central: CoreBluetooth.CBCentralManager, didFailToConnect peripheral: CoreBluetooth.CBPeripheral, error: (any Swift.Error)?)
+  @objc dynamic public func centralManager(_ central: CoreBluetooth.CBCentralManager, didDisconnectPeripheral peripheral: CoreBluetooth.CBPeripheral, error: (any Swift.Error)?)
+}
+extension SkaleKit.SKSkale : CoreBluetooth.CBPeripheralDelegate {
+  @objc dynamic public func peripheral(_ peripheral: CoreBluetooth.CBPeripheral, didDiscoverServices error: (any Swift.Error)?)
+  @objc dynamic public func peripheral(_ peripheral: CoreBluetooth.CBPeripheral, didDiscoverCharacteristicsFor service: CoreBluetooth.CBService, error: (any Swift.Error)?)
+  @objc dynamic public func peripheral(_ peripheral: CoreBluetooth.CBPeripheral, didUpdateValueFor characteristic: CoreBluetooth.CBCharacteristic, error: (any Swift.Error)?)
+  @objc dynamic public func peripheral(_ peripheral: CoreBluetooth.CBPeripheral, didWriteValueFor characteristic: CoreBluetooth.CBCharacteristic, error: (any Swift.Error)?)
+  @objc dynamic public func peripheral(_ peripheral: CoreBluetooth.CBPeripheral, didUpdateNotificationStateFor characteristic: CoreBluetooth.CBCharacteristic, error: (any Swift.Error)?)
+}
+@objc public class SKDevicePicker : ObjectiveC.NSObject {
+  public init(skale: SkaleKit.SKSkale)
+  public func show(completion: @escaping (CoreBluetooth.CBPeripheral?, (any Swift.Error)?) -> Swift.Void)
+  public func dismiss()
+  @objc deinit
+}
+extension SkaleKit.SKDevicePicker : AppKit.NSTableViewDataSource {
+  @_Concurrency.MainActor @preconcurrency @objc dynamic public func numberOfRows(in tableView: AppKit.NSTableView) -> Swift.Int
+}
+extension SkaleKit.SKDevicePicker : AppKit.NSTableViewDelegate {
+  @_Concurrency.MainActor @preconcurrency @objc dynamic public func tableView(_ tableView: AppKit.NSTableView, viewFor tableColumn: AppKit.NSTableColumn?, row: Swift.Int) -> AppKit.NSView?
+  @_Concurrency.MainActor @preconcurrency @objc dynamic public func tableViewSelectionDidChange(_ notification: Foundation.Notification)
+}
+extension SkaleKit.SKDevicePicker : AppKit.NSWindowDelegate {
+  @_Concurrency.MainActor @preconcurrency @objc dynamic public func windowWillClose(_ notification: Foundation.Notification)
+}
+extension SkaleKit.SKError : Swift.Equatable {}
+extension SkaleKit.SKError : Swift.Hashable {}
+extension SkaleKit.SKError : Swift.RawRepresentable {}
+extension SkaleKit.SKConnectionState : Swift.Equatable {}
+extension SkaleKit.SKConnectionState : Swift.Hashable {}
